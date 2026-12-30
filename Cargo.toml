@@ -1,3 +1,8 @@
 [workspace]
 resolver = "3"
 members = ["socks5", "httpproxy"]
+
+[workspace.package]
+version = "0.3.0"
+authors = ["airtrack <airtrack.sk@gmail.com>"]
+edition = "2024"

@@ -1,8 +1,8 @@
 [package]
 name = "httpproxy"
-version = "0.1.1"
-authors = ["airtrack <airtrack.sk@gmail.com>"]
-edition = "2024"
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
 
 [dependencies]
 tokio = { version = "1.38.0", features = ["full"] }
